@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+
+# ChromaDB
+chroma_db/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.hprof
+.cxx/
+.externalNativeBuild/
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

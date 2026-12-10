@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PyJWT[crypto]
+python-dotenv
+chromadb
+ollama
+pypdf
